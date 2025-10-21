@@ -1,0 +1,11 @@
+{
+  "editor.quickSuggestions": {
+    "other": false,
+    "comments": false,
+    "strings": false
+  },
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.inlineSuggest.enabled": false,       // disables ghost text
+  "editor.wordBasedSuggestions": "off",        // no local word completions
+  "editor.parameterHints.enabled": false       // no function parameter popups
+}
